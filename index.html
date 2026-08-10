@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iron Pulse Gym | Transforma tu Cuerpo</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- 1. Navbar Fija -->
+  <header class="header" id="header">
+    <nav class="navbar">
+      <a href="#hero" class="logo"><i class="fa-solid fa-dumbbell"></i> IRON<span>PULSE</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero" class="nav-link">Inicio</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#servicios" class="nav-link">Programas</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. Sección Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1>SUPERA TUS LÍMITES CADA DÍA</h1>
+        <p>El mejor equipamiento, entrenadores certificados y la comunidad que necesitas para alcanzar tu máxima versión física.</p>
+        <a href="#contacto" class="cta-btn">Pase Gratis de 1 Día</a>
+      </div>
+    </section>
+
+    <!-- 3. Sección Nosotros -->
+    <section class="nosotros" id="nosotros">
+      <div class="container">
+        <h2>¿Por qué Iron Pulse?</h2>
+        <p class="section-desc">Nos enfocamos en el entrenamiento de alto rendimiento adaptado a todos los niveles, desde principiantes hasta atletas de élite.</p>
+        <div class="nosotros-grid">
+          <div class="nosotros-card">
+            <i class="fa-solid fa-award"></i>
+            <h3>Coaches Certificados</h3>
+            <p>Atención personalizada y diseño de rutinas específicas para tus metas de fuerza o pérdida de grasa.</p>
+          </div>
+          <div class="nosotros-card">
+            <i class="fa-solid fa-clock"></i>
+            <h3>Acceso 24/7</h3>
+            <p>Entrena a la hora que mejor se adapte a tu estilo de vida con instalaciones seguras todo el día.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Sección Servicios / Programas -->
+    <section class="servicios" id="servicios">
+      <div class="container">
+        <h2>Nuestros Programas</h2>
+        <div class="servicios-grid">
+          <div class="card">
+            <i class="fa-solid fa-weight-hanging"></i>
+            <h3>Musculación y Fuerza</h3>
+            <p>Área de peso libre con mancuernas de alto tonelaje, racks de potencia y máquinas biomecánicas.</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <h3>Crossfit & HIIT</h3>
+            <p>Sesiones grupales de alta intensidad diseñadas para quemar calorías y aumentar tu resistencia cardiaca.</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-person-running"></i>
+            <h3>Zona Cardio</h3>
+            <p>Cintas de correr, caminadoras, elípticas y bicicletas estáticas de última generación con pantallas interactivas.</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-utensils"></i>
+            <h3>Asesoría Nutricional</h3>
+            <p>Planes de alimentación estructurados por nutriólogos deportivos para acelerar tus resultados.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Sección Formulario de Contacto -->
+    <section class="contacto" id="contacto">
+      <div class="container">
+        <h2>Únete a la Tribu</h2>
+        <p class="section-desc">Solicita tu clase de prueba o pide información sobre nuestras membresías sin compromiso.</p>
+        
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Carlos Mendoza">
+            <span class="error-msg" id="errorNombre"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+
+            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+            <span class="error-msg" id="errorEmail"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">¿Cuál es tu objetivo principal?</label>
+
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Ej. Quiero aumentar masa muscular y mejorar mi resistencia..."></textarea>
+            <span class="error-msg" id="errorMensaje"></span>
+          </div>
+
+          <button type="submit" class="cta-btn btn-submit">Obtener Pase Gratis</button>
+          <div class="success-msg" id="successMsg">¡Inscripción enviada! Te contactaremos por correo para confirmar tu pase gratis.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="currentYear"></span> Iron Pulse Gym. Todos los derechos reservados.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
